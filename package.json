@@ -1,0 +1,11 @@
+{
+  "name": "opnet-vibecode",
+  "private": true,
+  "workspaces": ["frontend", "indexer", "contracts"],
+  "scripts": {
+    "convex:dev": "convex dev"
+  },
+  "devDependencies": {
+    "convex": "^1.33.0"
+  }
+}

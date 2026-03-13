@@ -1,0 +1,11 @@
+# Contract-specific: generated ABIs, keys, build output
+abis/*
+*.key
+*.wallet
+build
+debug
+
+# Contract/repo-specific paths
+contract/V1ERC20/account-sepolia.txt
+tools/db/dump.rdb
+fixdb/
