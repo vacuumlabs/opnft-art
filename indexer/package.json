@@ -1,0 +1,30 @@
+{
+  "name": "indexer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:build": "node build/indexer/src/index.js",
+    "build": "tsc && mkdir -p build/convex && cp -r ../convex/_generated build/convex/",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "convex:dev": "npx convex dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@btc-vision/bitcoin": "^6.5.6",
+    "@btc-vision/transaction": "^1.7.31",
+    "convex": "^1.31.7",
+    "dotenv": "^16.4.7",
+    "opnet": "^1.7.35"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}

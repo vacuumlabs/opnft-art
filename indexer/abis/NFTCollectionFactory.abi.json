@@ -1,0 +1,142 @@
+{
+  "functions": [
+    {
+      "name": "setTemplateAddress",
+      "type": "Function",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [
+        {
+          "name": "templateAddress",
+          "type": "ADDRESS"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "success",
+          "type": "BOOL"
+        }
+      ]
+    },
+    {
+      "name": "createCollection",
+      "type": "Function",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "symbol",
+          "type": "STRING"
+        },
+        {
+          "name": "baseURI",
+          "type": "STRING"
+        },
+        {
+          "name": "maxSupply",
+          "type": "UINT256"
+        },
+        {
+          "name": "mintPrice",
+          "type": "UINT256"
+        },
+        {
+          "name": "maxPerWallet",
+          "type": "UINT256"
+        },
+        {
+          "name": "treasury",
+          "type": "STRING"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "collectionAddress",
+          "type": "ADDRESS"
+        }
+      ]
+    },
+    {
+      "name": "getTemplateAddress",
+      "type": "View",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "templateAddress",
+          "type": "ADDRESS"
+        }
+      ]
+    },
+    {
+      "name": "getCollectionCount",
+      "type": "View",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "count",
+          "type": "UINT256"
+        }
+      ]
+    },
+    {
+      "name": "getCollectionByIndex",
+      "type": "View",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [
+        {
+          "name": "index",
+          "type": "UINT256"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "collectionAddress",
+          "type": "ADDRESS"
+        }
+      ]
+    },
+    {
+      "name": "getCollectionCreator",
+      "type": "View",
+      "payable": false,
+      "onlyOwner": false,
+      "inputs": [
+        {
+          "name": "collection",
+          "type": "ADDRESS"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "creator",
+          "type": "ADDRESS"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "CollectionCreated",
+      "values": [
+        {
+          "name": "creator",
+          "type": "ADDRESS"
+        },
+        {
+          "name": "collection",
+          "type": "ADDRESS"
+        }
+      ],
+      "type": "Event"
+    }
+  ]
+}
